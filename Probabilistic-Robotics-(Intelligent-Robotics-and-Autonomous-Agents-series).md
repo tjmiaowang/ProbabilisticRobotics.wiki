@@ -1,0 +1,3 @@
+![cover](https://images-na.ssl-images-amazon.com/images/I/51oedehWUdL._SX440_BO1,204,203,200_.jpg)
+
+A robot is an uncertainty machine: its perception and decision-making capabilities must embed at their core the processes dealing with uncertainty. The book is an essential reference for the student, the teacher, and the researcher to understand the basics and the advanced methods of estimation theory, and the probabilistic models and processes underlying robot localization, SLAM, and decion making. A 'muust have' textbook!
